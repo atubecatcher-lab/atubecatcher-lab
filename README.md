@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://atubecatcher.com.br/download-gratuito/"><b>Download grátis</b></a> ·
-  <a href="https://atubecatcher.com.br/">Site oficial</a> ·
+  <a href="https://atubecatcher.com.br/">Site do projeto</a> ·
   <a href="https://atubecatcher.com.br/telas/">Telas do programa</a> ·
   <a href="https://atubecatcher.com.br/guias/">Guias</a>
 </p>
@@ -40,8 +40,9 @@ Veja as [35 telas do programa](https://atubecatcher.com.br/telas/).
 ## Instalação
 
 1. Baixe o instalador em [atubecatcher.com.br/download-gratuito](https://atubecatcher.com.br/download-gratuito/).
-2. Execute o arquivo e siga as etapas.
-3. Abra o aTube Catcher e escolha a ferramenta no menu lateral.
+2. [Confira a assinatura digital no Windows](https://atubecatcher.com.br/atube-catcher-e-seguro/#integridade) antes de executar o arquivo. A **Instasoft Tecnologia em Sistemas** assina digitalmente os instaladores da edição Free de 32 e 64 bits.
+3. Execute o arquivo e siga as etapas.
+4. Abra o aTube Catcher e escolha a ferramenta no menu lateral.
 
 Requisitos: Windows 10 ou Windows 11.
 
